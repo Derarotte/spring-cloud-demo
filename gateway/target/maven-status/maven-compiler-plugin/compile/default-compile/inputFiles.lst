@@ -1,0 +1,5 @@
+/home/ubuntu/spring/gateway/src/main/java/com/example/gateway/controller/FallbackController.java
+/home/ubuntu/spring/gateway/src/main/java/com/example/gateway/config/KeyResolverConfig.java
+/home/ubuntu/spring/gateway/src/main/java/com/example/gateway/GatewayApplication.java
+/home/ubuntu/spring/gateway/src/main/java/com/example/gateway/config/GatewayConfig.java
+/home/ubuntu/spring/gateway/src/main/java/com/example/gateway/filter/AuthGlobalFilter.java

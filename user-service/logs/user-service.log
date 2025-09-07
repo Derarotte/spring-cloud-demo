@@ -1,0 +1,1080 @@
+2025-09-07T06:46:39.582Z  INFO 9855 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 9855 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T06:46:39.587Z DEBUG 9855 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T06:46:39.590Z  INFO 9855 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T06:46:41.835Z  INFO 9855 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T06:46:41.838Z  INFO 9855 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T06:46:41.879Z  INFO 9855 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2025-09-07T06:46:42.558Z  INFO 9855 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=087872a6-fefe-3c23-9496-e5c93be8fa48
+2025-09-07T06:46:43.736Z  INFO 9855 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T06:46:43.748Z  INFO 9855 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T06:46:43.749Z  INFO 9855 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T06:46:43.945Z  INFO 9855 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T06:46:43.946Z  INFO 9855 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4241 ms
+2025-09-07T06:46:45.129Z  WARN 9855 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'authController': Unsatisfied dependency expressed through field 'userService': Error creating bean with name 'userServiceImpl': Unsatisfied dependency expressed through field 'jwtUtils': No qualifying bean of type 'com.example.common.utils.JwtUtils' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2025-09-07T06:46:45.130Z  INFO 9855 --- [main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+2025-09-07T06:46:45.133Z  INFO 9855 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-09-07T06:46:45.258Z  INFO 9855 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-07T06:46:45.283Z ERROR 9855 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field jwtUtils in com.example.user.service.impl.UserServiceImpl required a bean of type 'com.example.common.utils.JwtUtils' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.example.common.utils.JwtUtils' in your configuration.
+
+2025-09-07T06:49:22.064Z  INFO 15370 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 15370 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T06:49:22.077Z DEBUG 15370 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T06:49:22.083Z  INFO 15370 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T06:49:26.731Z  INFO 15370 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T06:49:26.737Z  INFO 15370 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T06:49:26.792Z  INFO 15370 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+2025-09-07T06:49:27.497Z  INFO 15370 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b0133ec5-ad4d-3862-88c8-db3be264d070
+2025-09-07T06:49:27.726Z  WARN 15370 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T06:49:27.728Z  WARN 15370 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T06:49:28.777Z  INFO 15370 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T06:49:28.789Z  INFO 15370 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T06:49:28.790Z  INFO 15370 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T06:49:28.956Z  INFO 15370 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T06:49:28.956Z  INFO 15370 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6410 ms
+2025-09-07T06:49:31.583Z  WARN 15370 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: bfbf4a0f-d979-4ade-984e-1b6eda1c2b39
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-07T06:49:32.872Z  INFO 15370 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-09-07T06:49:33.014Z  INFO 15370 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@193d73d3, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5cb4ba80, org.springframework.security.web.context.SecurityContextHolderFilter@25031fd4, org.springframework.security.web.header.HeaderWriterFilter@2d732cda, org.springframework.security.web.authentication.logout.LogoutFilter@3749c6ac, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@77262e71, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5ab29866, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@978475b, org.springframework.security.web.session.SessionManagementFilter@17b9c9ff, org.springframework.security.web.access.ExceptionTranslationFilter@1e186006, org.springframework.security.web.access.intercept.AuthorizationFilter@3f473daf]
+2025-09-07T06:49:35.200Z  INFO 15370 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-07T06:49:35.449Z  WARN 15370 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07T06:49:35.704Z  INFO 15370 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-07T06:49:35.824Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-07T06:49:35.835Z  INFO 15370 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T06:49:35.873Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T06:49:35.873Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T06:49:35.873Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T06:49:35.874Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T06:49:35.874Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T06:49:35.874Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-07T06:49:35.874Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T06:49:37.043Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T06:49:37.047Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-07T06:49:37.051Z  INFO 15370 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07T06:49:37.059Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757227777057 with initial instances count: 0
+2025-09-07T06:49:37.089Z  INFO 15370 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2025-09-07T06:49:37.090Z  INFO 15370 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757227777090, current=UP, previous=STARTING]
+2025-09-07T06:49:37.093Z  INFO 15370 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T06:49:37.138Z  INFO 15370 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-09-07T06:49:37.142Z  INFO 15370 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-07T06:49:37.256Z  INFO 15370 --- [main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 17.107 seconds (process running for 18.44)
+2025-09-07T06:49:37.479Z  INFO 15370 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T06:50:07.048Z  INFO 15370 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T06:50:07.048Z  INFO 15370 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T06:50:07.048Z  INFO 15370 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T06:50:07.048Z  INFO 15370 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T06:50:07.048Z  INFO 15370 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T06:50:07.048Z  INFO 15370 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-09-07T06:50:07.049Z  INFO 15370 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T06:50:07.456Z  INFO 15370 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T06:50:07.503Z  INFO 15370 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T06:50:07.504Z  INFO 15370 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T06:50:07.507Z  INFO 15370 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-09-07T06:50:07.543Z DEBUG 15370 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /actuator/health
+2025-09-07T06:50:07.568Z DEBUG 15370 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T06:50:07.585Z DEBUG 15370 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /actuator/health
+2025-09-07T06:50:07.804Z  INFO 15370 --- [http-nio-8081-exec-1] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2025-09-07T06:50:08.935Z  WARN 15370 --- [boundedElastic-1] o.s.b.a.d.r.RedisReactiveHealthIndicator : Redis health check failed
+
+org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.translateException(LettuceConnectionFactory.java:1604) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1535) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getNativeConnection(LettuceConnectionFactory.java:1360) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getConnection(LettuceConnectionFactory.java:1343) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getSharedReactiveConnection(LettuceConnectionFactory.java:1085) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:481) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:107) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	at reactor.core.publisher.MonoSupplier.call(MonoSupplier.java:67) ~[reactor-core-3.5.11.jar:3.5.11]
+	at reactor.core.publisher.FluxSubscribeOnCallable$CallableSubscribeOnSubscription.run(FluxSubscribeOnCallable.java:227) ~[reactor-core-3.5.11.jar:3.5.11]
+	at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:68) ~[reactor-core-3.5.11.jar:3.5.11]
+	at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:28) ~[reactor-core-3.5.11.jar:3.5.11]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+Caused by: io.lettuce.core.RedisConnectionException: Unable to connect to localhost/<unresolved>:6379
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:78) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:56) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.AbstractRedisClient.getConnection(AbstractRedisClient.java:350) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.RedisClient.connect(RedisClient.java:216) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.lambda$getConnection$1(StandaloneConnectionProvider.java:112) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	at java.base/java.util.Optional.orElseGet(Optional.java:364) ~[na:na]
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.getConnection(StandaloneConnectionProvider.java:112) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1533) ~[spring-data-redis-3.1.5.jar:3.1.5]
+	... 14 common frames omitted
+Caused by: io.lettuce.core.RedisCommandExecutionException: NOAUTH HELLO must be called with the client already authenticated, otherwise the HELLO <proto> AUTH <user> <pass> option can be used to authenticate the client and select the RESP protocol version at the same time
+	at io.lettuce.core.internal.ExceptionFactory.createExecutionException(ExceptionFactory.java:147) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.internal.ExceptionFactory.createExecutionException(ExceptionFactory.java:116) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.protocol.AsyncCommand.completeResult(AsyncCommand.java:120) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.protocol.AsyncCommand.complete(AsyncCommand.java:111) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.protocol.CommandWrapper.complete(CommandWrapper.java:63) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.protocol.CommandHandler.complete(CommandHandler.java:746) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.protocol.CommandHandler.decode(CommandHandler.java:681) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.lettuce.core.protocol.CommandHandler.channelRead(CommandHandler.java:598) ~[lettuce-core-6.2.6.RELEASE.jar:6.2.6.RELEASE]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.100.Final.jar:4.1.100.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.100.Final.jar:4.1.100.Final]
+	... 1 common frames omitted
+
+2025-09-07T06:50:21.302Z DEBUG 15370 --- [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T06:50:21.304Z DEBUG 15370 --- [http-nio-8081-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T06:50:21.308Z DEBUG 15370 --- [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T06:50:22.031Z  INFO 15370 --- [http-nio-8081-exec-2] c.e.user.service.impl.UserServiceImpl    : 用户注册成功,用户ID:1964581993211277314
+2025-09-07T06:50:30.625Z DEBUG 15370 --- [http-nio-8081-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T06:50:30.629Z DEBUG 15370 --- [http-nio-8081-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T06:50:30.631Z DEBUG 15370 --- [http-nio-8081-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T06:50:30.978Z  INFO 15370 --- [http-nio-8081-exec-4] c.e.user.service.impl.UserServiceImpl    : 用户登录成功,用户ID:1964581993211277314
+2025-09-07T06:53:06.277Z  INFO 15370 --- [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application USER-SERVICE with eureka with status DOWN
+2025-09-07T06:53:06.279Z  INFO 15370 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757227986279, current=DOWN, previous=UP]
+2025-09-07T06:53:06.281Z  INFO 15370 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T06:53:06.443Z  INFO 15370 --- [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
+2025-09-07T06:53:06.455Z  INFO 15370 --- [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed
+2025-09-07T06:53:06.456Z  INFO 15370 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-07T06:53:06.575Z  INFO 15370 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T06:53:06.592Z  INFO 15370 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-07T06:53:06.938Z  INFO 15370 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - deregister  status: 200
+2025-09-07T06:53:06.965Z  INFO 15370 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-07T06:54:08.789Z  INFO 16235 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 16235 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T06:54:08.793Z DEBUG 16235 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T06:54:08.798Z  INFO 16235 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T06:54:09.350Z  WARN 16235 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.example.user.UserServiceApplication]
+2025-09-07T06:54:09.550Z ERROR 16235 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.example.user.UserServiceApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:178) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:415) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:287) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:344) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:115) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:779) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.1.5.jar:3.1.5]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:738) ~[spring-boot-3.1.5.jar:3.1.5]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:440) ~[spring-boot-3.1.5.jar:3.1.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:316) ~[spring-boot-3.1.5.jar:3.1.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1306) ~[spring-boot-3.1.5.jar:3.1.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1295) ~[spring-boot-3.1.5.jar:3.1.5]
+	at com.example.user.UserServiceApplication.main(UserServiceApplication.java:13) ~[classes/:na]
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'redisConfig' for bean class [com.example.common.config.RedisConfig] conflicts with existing, non-compatible bean definition of same name and class [com.example.user.config.RedisConfig]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:349) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:287) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:289) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:243) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:196) ~[spring-context-6.0.13.jar:6.0.13]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:164) ~[spring-context-6.0.13.jar:6.0.13]
+	... 13 common frames omitted
+
+2025-09-07T06:55:28.725Z  INFO 16498 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 16498 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T06:55:28.729Z DEBUG 16498 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T06:55:28.732Z  INFO 16498 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T06:55:31.139Z  INFO 16498 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T06:55:31.142Z  INFO 16498 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T06:55:31.177Z  INFO 16498 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2025-09-07T06:55:31.863Z  INFO 16498 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b0133ec5-ad4d-3862-88c8-db3be264d070
+2025-09-07T06:55:32.154Z  WARN 16498 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T06:55:32.157Z  WARN 16498 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T06:55:33.259Z  INFO 16498 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T06:55:33.297Z  INFO 16498 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T06:55:33.298Z  INFO 16498 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T06:55:33.500Z  INFO 16498 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T06:55:33.501Z  INFO 16498 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4648 ms
+2025-09-07T06:55:35.988Z  WARN 16498 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: d83bcd2f-7475-44fe-9a71-f782dbd777b8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-07T06:55:37.438Z  INFO 16498 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-09-07T06:55:37.579Z  INFO 16498 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6d3194ff, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@393d4e34, org.springframework.security.web.context.SecurityContextHolderFilter@24455d50, org.springframework.security.web.header.HeaderWriterFilter@1a4564a2, org.springframework.security.web.authentication.logout.LogoutFilter@20a7ce0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@76b6bad3, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@29612ee2, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@123d666b, org.springframework.security.web.session.SessionManagementFilter@379df603, org.springframework.security.web.access.ExceptionTranslationFilter@9120cb5, org.springframework.security.web.access.intercept.AuthorizationFilter@3c4231e5]
+2025-09-07T06:55:40.231Z  INFO 16498 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-07T06:55:40.440Z  WARN 16498 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07T06:55:40.611Z  INFO 16498 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-07T06:55:40.763Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-07T06:55:40.772Z  INFO 16498 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T06:55:40.810Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T06:55:40.811Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T06:55:40.811Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T06:55:40.811Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T06:55:40.811Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T06:55:40.811Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-07T06:55:40.811Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T06:55:41.451Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T06:55:41.454Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-07T06:55:41.460Z  INFO 16498 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07T06:55:41.468Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757228141467 with initial instances count: 0
+2025-09-07T06:55:41.491Z  INFO 16498 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2025-09-07T06:55:41.491Z  INFO 16498 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757228141491, current=UP, previous=STARTING]
+2025-09-07T06:55:41.493Z  INFO 16498 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T06:55:41.537Z  INFO 16498 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-09-07T06:55:41.541Z  INFO 16498 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-07T06:55:41.658Z  INFO 16498 --- [main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 14.122 seconds (process running for 15.269)
+2025-09-07T06:55:41.881Z  INFO 16498 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T06:56:11.456Z  INFO 16498 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T06:56:11.456Z  INFO 16498 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T06:56:11.456Z  INFO 16498 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T06:56:11.457Z  INFO 16498 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T06:56:11.457Z  INFO 16498 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T06:56:11.457Z  INFO 16498 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-09-07T06:56:11.457Z  INFO 16498 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T06:56:11.661Z  INFO 16498 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T06:57:43.145Z  INFO 16498 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T06:57:43.145Z  INFO 16498 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T06:57:43.148Z  INFO 16498 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-09-07T06:57:43.176Z DEBUG 16498 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /api/users/login
+2025-09-07T06:57:43.211Z DEBUG 16498 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T06:57:43.262Z DEBUG 16498 --- [http-nio-8081-exec-1] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2025-09-07T06:57:43.274Z DEBUG 16498 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /error
+2025-09-07T06:57:43.284Z DEBUG 16498 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T06:57:43.285Z DEBUG 16498 --- [http-nio-8081-exec-1] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2025-09-07T06:58:58.133Z  INFO 16913 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 16913 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T06:58:58.136Z DEBUG 16913 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T06:58:58.137Z  INFO 16913 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T06:59:00.435Z  INFO 16913 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T06:59:00.438Z  INFO 16913 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T06:59:00.474Z  INFO 16913 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2025-09-07T06:59:01.200Z  INFO 16913 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b0133ec5-ad4d-3862-88c8-db3be264d070
+2025-09-07T06:59:01.404Z  WARN 16913 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T06:59:01.406Z  WARN 16913 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T06:59:02.536Z  INFO 16913 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T06:59:02.549Z  INFO 16913 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T06:59:02.549Z  INFO 16913 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T06:59:02.739Z  INFO 16913 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T06:59:02.739Z  INFO 16913 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4455 ms
+2025-09-07T06:59:05.345Z  WARN 16913 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: ec988a28-b6ec-424b-90d0-c3c76d9fe4ac
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-07T06:59:06.641Z  INFO 16913 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-09-07T06:59:06.812Z  INFO 16913 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@42a89cef, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7f33ad20, org.springframework.security.web.context.SecurityContextHolderFilter@16160a37, org.springframework.security.web.header.HeaderWriterFilter@5bb45afc, org.springframework.security.web.authentication.logout.LogoutFilter@7e8f97dd, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@51d41b97, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@798753cc, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@52a23575, org.springframework.security.web.session.SessionManagementFilter@4cb87009, org.springframework.security.web.access.ExceptionTranslationFilter@7692c0e9, org.springframework.security.web.access.intercept.AuthorizationFilter@420068a]
+2025-09-07T06:59:09.155Z  INFO 16913 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-07T06:59:09.360Z  WARN 16913 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07T06:59:09.521Z  INFO 16913 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-07T06:59:09.612Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-07T06:59:09.620Z  INFO 16913 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T06:59:09.646Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T06:59:09.647Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T06:59:09.647Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T06:59:09.647Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T06:59:09.647Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T06:59:09.647Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-07T06:59:09.647Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T06:59:10.251Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T06:59:10.255Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-07T06:59:10.258Z  INFO 16913 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07T06:59:10.264Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757228350263 with initial instances count: 1
+2025-09-07T06:59:10.288Z  INFO 16913 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2025-09-07T06:59:10.289Z  INFO 16913 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757228350289, current=UP, previous=STARTING]
+2025-09-07T06:59:10.291Z  INFO 16913 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T06:59:10.342Z  INFO 16913 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-09-07T06:59:10.343Z  INFO 16913 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-07T06:59:10.410Z  INFO 16913 --- [main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 13.124 seconds (process running for 13.723)
+2025-09-07T06:59:10.615Z  INFO 16913 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T06:59:26.591Z  INFO 16913 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T06:59:26.591Z  INFO 16913 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T06:59:26.596Z  INFO 16913 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2025-09-07T06:59:26.655Z DEBUG 16913 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /api/users/register
+2025-09-07T06:59:26.682Z DEBUG 16913 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T06:59:26.708Z DEBUG 16913 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /api/users/register
+2025-09-07T06:59:26.752Z DEBUG 16913 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /error
+2025-09-07T06:59:26.778Z DEBUG 16913 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T06:59:26.787Z DEBUG 16913 --- [http-nio-8081-exec-1] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2025-09-07T06:59:34.767Z DEBUG 16913 --- [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /api/users/register
+2025-09-07T06:59:34.771Z DEBUG 16913 --- [http-nio-8081-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T06:59:34.773Z DEBUG 16913 --- [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /api/users/register
+2025-09-07T06:59:34.777Z DEBUG 16913 --- [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /error
+2025-09-07T06:59:34.780Z DEBUG 16913 --- [http-nio-8081-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T06:59:34.781Z DEBUG 16913 --- [http-nio-8081-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2025-09-07T07:00:32.388Z  INFO 17249 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 17249 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T07:00:32.393Z DEBUG 17249 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T07:00:32.395Z  INFO 17249 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T07:00:34.748Z  INFO 17249 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T07:00:34.751Z  INFO 17249 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T07:00:34.786Z  INFO 17249 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2025-09-07T07:00:35.553Z  INFO 17249 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b0133ec5-ad4d-3862-88c8-db3be264d070
+2025-09-07T07:00:35.759Z  WARN 17249 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:00:35.761Z  WARN 17249 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:00:36.868Z  INFO 17249 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T07:00:36.884Z  INFO 17249 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T07:00:36.884Z  INFO 17249 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T07:00:37.128Z  INFO 17249 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T07:00:37.128Z  INFO 17249 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4622 ms
+2025-09-07T07:00:39.631Z  WARN 17249 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: e84a1185-d6e5-4598-89db-26e6bab12648
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-07T07:00:41.015Z  INFO 17249 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-09-07T07:00:41.218Z  INFO 17249 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@436103b1, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@427128a6, org.springframework.security.web.context.SecurityContextHolderFilter@47462daf, org.springframework.security.web.header.HeaderWriterFilter@16b713dd, org.springframework.security.web.authentication.logout.LogoutFilter@79d8075c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1d82d35c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@44b5b54, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@701c413, org.springframework.security.web.session.SessionManagementFilter@21ebf9be, org.springframework.security.web.access.ExceptionTranslationFilter@4b20a8e4, org.springframework.security.web.access.intercept.AuthorizationFilter@601ca994]
+2025-09-07T07:00:43.508Z  INFO 17249 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-07T07:00:43.693Z  WARN 17249 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07T07:00:43.851Z  INFO 17249 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-07T07:00:43.945Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-07T07:00:43.953Z  INFO 17249 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T07:00:43.978Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T07:00:43.979Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T07:00:43.979Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T07:00:43.979Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T07:00:43.979Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T07:00:43.979Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-07T07:00:43.979Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T07:00:44.762Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T07:00:44.766Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-07T07:00:44.770Z  INFO 17249 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07T07:00:44.776Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757228444775 with initial instances count: 1
+2025-09-07T07:00:44.797Z  INFO 17249 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2025-09-07T07:00:44.798Z  INFO 17249 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757228444798, current=UP, previous=STARTING]
+2025-09-07T07:00:44.800Z  INFO 17249 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T07:00:44.877Z  INFO 17249 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-09-07T07:00:44.887Z  INFO 17249 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-07T07:00:44.963Z  INFO 17249 --- [main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 13.339 seconds (process running for 13.887)
+2025-09-07T07:00:45.143Z  INFO 17249 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T07:01:12.869Z  INFO 17249 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T07:01:12.869Z  INFO 17249 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T07:01:12.877Z  INFO 17249 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2025-09-07T07:01:12.908Z DEBUG 17249 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T07:01:12.943Z DEBUG 17249 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:01:12.967Z DEBUG 17249 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T07:01:13.342Z  INFO 17249 --- [http-nio-8081-exec-1] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2025-09-07T07:01:13.744Z ERROR 17249 --- [http-nio-8081-exec-1] c.e.c.exception.GlobalExceptionHandler   : 业务异常:
+
+com.example.common.exception.BusinessException: 用户名已存在
+	at com.example.user.service.impl.UserServiceImpl.register(UserServiceImpl.java:62) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.13.jar:6.0.13]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.0.13.jar:6.0.13]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.0.13.jar:6.0.13]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:751) ~[spring-aop-6.0.13.jar:6.0.13]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.0.13.jar:6.0.13]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:391) ~[spring-tx-6.0.13.jar:6.0.13]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.0.13.jar:6.0.13]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.0.13.jar:6.0.13]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:751) ~[spring-aop-6.0.13.jar:6.0.13]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:703) ~[spring-aop-6.0.13.jar:6.0.13]
+	at com.example.user.service.impl.UserServiceImpl$$SpringCGLIB$$0.register(<generated>) ~[classes/:na]
+	at com.example.user.controller.AuthController.register(AuthController.java:39) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:884) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1081) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.15.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.15.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-09-07T07:01:37.445Z DEBUG 17249 --- [http-nio-8081-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T07:01:37.446Z DEBUG 17249 --- [http-nio-8081-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:01:37.448Z DEBUG 17249 --- [http-nio-8081-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T07:01:37.475Z ERROR 17249 --- [http-nio-8081-exec-3] c.e.c.exception.GlobalExceptionHandler   : 参数校验异常:username:用户名不能为空;
+2025-09-07T07:01:52.673Z DEBUG 17249 --- [http-nio-8081-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T07:01:52.677Z DEBUG 17249 --- [http-nio-8081-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:01:52.679Z DEBUG 17249 --- [http-nio-8081-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T07:01:52.883Z ERROR 17249 --- [http-nio-8081-exec-4] c.e.c.exception.GlobalExceptionHandler   : 业务异常:
+
+com.example.common.exception.BusinessException: 密码错误
+	at com.example.user.service.impl.UserServiceImpl.login(UserServiceImpl.java:44) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.13.jar:6.0.13]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:699) ~[spring-aop-6.0.13.jar:6.0.13]
+	at com.example.user.service.impl.UserServiceImpl$$SpringCGLIB$$0.login(<generated>) ~[classes/:na]
+	at com.example.user.controller.AuthController.login(AuthController.java:29) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:884) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1081) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.15.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.15.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-09-07T07:02:06.867Z DEBUG 17249 --- [http-nio-8081-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /auth/register
+2025-09-07T07:02:06.869Z DEBUG 17249 --- [http-nio-8081-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:02:06.870Z DEBUG 17249 --- [http-nio-8081-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /auth/register
+2025-09-07T07:02:07.209Z  INFO 17249 --- [http-nio-8081-exec-5] c.e.user.service.impl.UserServiceImpl    : 用户注册成功,用户ID:1964584950908665858
+2025-09-07T07:02:15.721Z DEBUG 17249 --- [http-nio-8081-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T07:02:15.726Z DEBUG 17249 --- [http-nio-8081-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:02:15.731Z DEBUG 17249 --- [http-nio-8081-exec-7] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T07:02:16.900Z  INFO 17249 --- [http-nio-8081-exec-7] c.e.user.service.impl.UserServiceImpl    : 用户登录成功,用户ID:1964584950908665858
+2025-09-07T07:04:46.201Z  INFO 17855 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 17855 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T07:04:46.206Z DEBUG 17855 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T07:04:46.207Z  INFO 17855 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T07:04:48.621Z  INFO 17855 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T07:04:48.624Z  INFO 17855 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T07:04:48.662Z  INFO 17855 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2025-09-07T07:04:49.398Z  INFO 17855 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b0133ec5-ad4d-3862-88c8-db3be264d070
+2025-09-07T07:04:49.682Z  WARN 17855 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:04:49.683Z  WARN 17855 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:04:50.885Z  INFO 17855 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T07:04:50.913Z  INFO 17855 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T07:04:50.918Z  INFO 17855 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T07:04:51.210Z  INFO 17855 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T07:04:51.211Z  INFO 17855 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4873 ms
+2025-09-07T07:04:53.698Z  WARN 17855 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: e82124cb-57ff-4e6f-b9da-1598847f3dec
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-07T07:04:54.988Z  INFO 17855 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-09-07T07:04:55.230Z  INFO 17855 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1bb3e150, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6821d4e1, org.springframework.security.web.context.SecurityContextHolderFilter@5ab29866, org.springframework.security.web.header.HeaderWriterFilter@4e77f29e, org.springframework.security.web.authentication.logout.LogoutFilter@59043128, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1d208795, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4b8c9729, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3ac76ad9, org.springframework.security.web.session.SessionManagementFilter@77902ed6, org.springframework.security.web.access.ExceptionTranslationFilter@58922a00, org.springframework.security.web.access.intercept.AuthorizationFilter@542c6165]
+2025-09-07T07:04:57.518Z  INFO 17855 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-07T07:04:57.785Z  WARN 17855 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07T07:04:57.951Z  INFO 17855 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-07T07:04:58.056Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-07T07:04:58.064Z  INFO 17855 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T07:04:58.093Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T07:04:58.093Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T07:04:58.094Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T07:04:58.094Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T07:04:58.094Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T07:04:58.094Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-07T07:04:58.094Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T07:04:58.815Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T07:04:58.823Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-07T07:04:58.829Z  INFO 17855 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07T07:04:58.841Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757228698840 with initial instances count: 1
+2025-09-07T07:04:58.878Z  INFO 17855 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2025-09-07T07:04:58.879Z  INFO 17855 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757228698879, current=UP, previous=STARTING]
+2025-09-07T07:04:58.883Z  INFO 17855 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T07:04:58.961Z  INFO 17855 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-09-07T07:04:58.965Z  INFO 17855 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-07T07:04:59.070Z  INFO 17855 --- [main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 13.863 seconds (process running for 14.43)
+2025-09-07T07:04:59.263Z  INFO 17855 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T07:05:30.845Z  INFO 17855 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T07:05:30.845Z  INFO 17855 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T07:05:30.848Z  INFO 17855 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-09-07T07:05:30.870Z DEBUG 17855 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T07:05:30.898Z DEBUG 17855 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:05:30.912Z DEBUG 17855 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T07:05:31.414Z  INFO 17855 --- [http-nio-8081-exec-1] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2025-09-07T07:05:32.536Z  INFO 17855 --- [http-nio-8081-exec-1] c.e.user.service.impl.UserServiceImpl    : 用户登录成功,用户ID:1964584950908665858
+2025-09-07T07:10:38.642Z  INFO 18131 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 18131 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T07:10:38.652Z DEBUG 18131 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T07:10:38.656Z  INFO 18131 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T07:10:41.018Z  INFO 18131 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T07:10:41.023Z  INFO 18131 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T07:10:41.077Z  INFO 18131 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 0 Redis repository interfaces.
+2025-09-07T07:10:41.811Z  INFO 18131 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b0133ec5-ad4d-3862-88c8-db3be264d070
+2025-09-07T07:10:42.075Z  WARN 18131 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:10:42.078Z  WARN 18131 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:10:43.282Z  INFO 18131 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T07:10:43.333Z  INFO 18131 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T07:10:43.333Z  INFO 18131 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T07:10:43.600Z  INFO 18131 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T07:10:43.600Z  INFO 18131 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4830 ms
+2025-09-07T07:10:46.374Z  WARN 18131 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 4438dc00-f54f-462e-ae24-56c28ed3c073
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-07T07:10:47.803Z  INFO 18131 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-09-07T07:10:48.025Z  INFO 18131 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6cee52e2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7842260f, org.springframework.security.web.context.SecurityContextHolderFilter@2c376461, org.springframework.security.web.header.HeaderWriterFilter@bb160fb, org.springframework.security.web.authentication.logout.LogoutFilter@390e814c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7e8f97dd, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6af02de0, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7cb4d4ee, org.springframework.security.web.session.SessionManagementFilter@3f36c191, org.springframework.security.web.access.ExceptionTranslationFilter@16b713dd, org.springframework.security.web.access.intercept.AuthorizationFilter@28468162]
+2025-09-07T07:10:50.475Z  INFO 18131 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-07T07:10:50.656Z  WARN 18131 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07T07:10:50.823Z  INFO 18131 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-07T07:10:50.924Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-07T07:10:50.932Z  INFO 18131 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T07:10:50.958Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T07:10:50.958Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T07:10:50.958Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T07:10:50.958Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T07:10:50.958Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T07:10:50.958Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-07T07:10:50.959Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T07:10:51.803Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T07:10:51.807Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-07T07:10:51.811Z  INFO 18131 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07T07:10:51.817Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757229051816 with initial instances count: 1
+2025-09-07T07:10:51.847Z  INFO 18131 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2025-09-07T07:10:51.847Z  INFO 18131 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757229051847, current=UP, previous=STARTING]
+2025-09-07T07:10:51.850Z  INFO 18131 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T07:10:51.943Z  INFO 18131 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-09-07T07:10:51.944Z  INFO 18131 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-07T07:10:52.029Z  INFO 18131 --- [main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 14.264 seconds (process running for 15.275)
+2025-09-07T07:10:52.200Z  INFO 18131 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T07:11:12.893Z  INFO 18131 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T07:11:12.896Z  INFO 18131 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T07:11:12.904Z  INFO 18131 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2025-09-07T07:11:12.945Z DEBUG 18131 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T07:11:12.980Z DEBUG 18131 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:11:13.019Z DEBUG 18131 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T07:11:13.390Z  INFO 18131 --- [http-nio-8081-exec-1] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2025-09-07T07:11:14.475Z  INFO 18131 --- [http-nio-8081-exec-1] c.e.user.service.impl.UserServiceImpl    : 用户登录成功,用户ID:1964584950908665858
+2025-09-07T07:15:50.962Z  INFO 18131 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T07:17:15.384Z  INFO 18686 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 18686 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T07:17:15.388Z DEBUG 18686 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T07:17:15.392Z  INFO 18686 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T07:17:17.757Z  INFO 18686 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T07:17:17.761Z  INFO 18686 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T07:17:17.798Z  INFO 18686 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2025-09-07T07:17:18.612Z  INFO 18686 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b0133ec5-ad4d-3862-88c8-db3be264d070
+2025-09-07T07:17:18.814Z  WARN 18686 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:17:18.815Z  WARN 18686 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:17:20.015Z  INFO 18686 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T07:17:20.027Z  INFO 18686 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T07:17:20.028Z  INFO 18686 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T07:17:20.230Z  INFO 18686 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T07:17:20.230Z  INFO 18686 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4702 ms
+2025-09-07T07:17:22.915Z  WARN 18686 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 215fc75d-fb17-4c24-9be1-7cc6a1f66059
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-07T07:17:24.327Z  INFO 18686 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-09-07T07:17:24.489Z  INFO 18686 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6cee52e2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7842260f, org.springframework.security.web.context.SecurityContextHolderFilter@2c376461, org.springframework.security.web.header.HeaderWriterFilter@bb160fb, org.springframework.security.web.authentication.logout.LogoutFilter@390e814c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7e8f97dd, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6af02de0, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7cb4d4ee, org.springframework.security.web.session.SessionManagementFilter@3f36c191, org.springframework.security.web.access.ExceptionTranslationFilter@16b713dd, org.springframework.security.web.access.intercept.AuthorizationFilter@28468162]
+2025-09-07T07:17:26.832Z  INFO 18686 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-07T07:17:27.074Z  WARN 18686 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07T07:17:27.254Z  INFO 18686 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-07T07:17:27.356Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-07T07:17:27.363Z  INFO 18686 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T07:17:27.391Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T07:17:27.391Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T07:17:27.391Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T07:17:27.391Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T07:17:27.391Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T07:17:27.392Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-07T07:17:27.392Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T07:17:28.181Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T07:17:28.185Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-07T07:17:28.188Z  INFO 18686 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07T07:17:28.195Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757229448194 with initial instances count: 1
+2025-09-07T07:17:28.221Z  INFO 18686 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2025-09-07T07:17:28.221Z  INFO 18686 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757229448221, current=UP, previous=STARTING]
+2025-09-07T07:17:28.224Z  INFO 18686 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T07:17:28.261Z  INFO 18686 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-09-07T07:17:28.263Z  INFO 18686 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-07T07:17:28.336Z  INFO 18686 --- [main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 13.953 seconds (process running for 15.092)
+2025-09-07T07:17:28.441Z  INFO 18686 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T07:17:44.182Z  INFO 18686 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T07:17:44.182Z  INFO 18686 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T07:17:44.189Z  INFO 18686 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2025-09-07T07:17:44.224Z DEBUG 18686 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T07:17:44.247Z DEBUG 18686 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:17:44.266Z DEBUG 18686 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T07:17:44.712Z  INFO 18686 --- [http-nio-8081-exec-1] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2025-09-07T07:17:45.798Z  INFO 18686 --- [http-nio-8081-exec-1] c.e.user.service.impl.UserServiceImpl    : 用户登录成功,用户ID:1964584950908665858
+2025-09-07T07:19:38.547Z  INFO 18999 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 18999 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T07:19:38.553Z DEBUG 18999 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T07:19:38.557Z  INFO 18999 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T07:19:41.071Z  INFO 18999 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T07:19:41.075Z  INFO 18999 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T07:19:41.113Z  INFO 18999 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2025-09-07T07:19:41.956Z  INFO 18999 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=bdf0220c-6be3-394c-bc0e-89d5295a4f03
+2025-09-07T07:19:42.177Z  WARN 18999 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:19:42.178Z  WARN 18999 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:19:43.393Z  INFO 18999 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T07:19:43.405Z  INFO 18999 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T07:19:43.406Z  INFO 18999 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T07:19:43.621Z  INFO 18999 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T07:19:43.622Z  INFO 18999 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4942 ms
+2025-09-07T07:19:46.237Z  WARN 18999 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 384e737e-1e81-480f-b4c6-17eb11809059
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-07T07:19:47.715Z  INFO 18999 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-09-07T07:19:47.971Z  INFO 18999 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@75ff2b6d, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@20a7ce0, org.springframework.security.web.context.SecurityContextHolderFilter@f047670, org.springframework.security.web.header.HeaderWriterFilter@24ae2183, org.springframework.security.web.authentication.logout.LogoutFilter@f943847, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1a916120, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6f09cb98, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4ee80a94, org.springframework.security.web.session.SessionManagementFilter@1d9cac6e, org.springframework.security.web.access.ExceptionTranslationFilter@39dee5fd, org.springframework.security.web.access.intercept.AuthorizationFilter@7bbc11ed]
+2025-09-07T07:19:50.452Z  INFO 18999 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-07T07:19:50.638Z  WARN 18999 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07T07:19:50.795Z  INFO 18999 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-07T07:19:50.897Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-07T07:19:50.905Z  INFO 18999 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T07:19:50.934Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T07:19:50.935Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T07:19:50.935Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T07:19:50.935Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T07:19:50.935Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T07:19:50.935Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-07T07:19:50.935Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T07:19:51.860Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T07:19:51.864Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-07T07:19:51.868Z  INFO 18999 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07T07:19:51.876Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757229591875 with initial instances count: 1
+2025-09-07T07:19:51.899Z  INFO 18999 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2025-09-07T07:19:51.900Z  INFO 18999 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757229591900, current=UP, previous=STARTING]
+2025-09-07T07:19:51.905Z  INFO 18999 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T07:19:51.991Z  INFO 18999 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-09-07T07:19:51.998Z  INFO 18999 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-07T07:19:52.119Z  INFO 18999 --- [main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 14.419 seconds (process running for 15.08)
+2025-09-07T07:19:52.417Z  INFO 18999 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T07:20:12.275Z  INFO 18999 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T07:20:12.277Z  INFO 18999 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T07:20:12.283Z  INFO 18999 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2025-09-07T07:20:12.309Z DEBUG 18999 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T07:20:12.334Z DEBUG 18999 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:20:12.353Z DEBUG 18999 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T07:20:12.678Z  INFO 18999 --- [http-nio-8081-exec-1] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2025-09-07T07:20:13.790Z  INFO 18999 --- [http-nio-8081-exec-1] c.e.user.service.impl.UserServiceImpl    : 用户登录成功,用户ID:1964584950908665858
+2025-09-07T07:22:59.613Z  INFO 18999 --- [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application USER-SERVICE with eureka with status DOWN
+2025-09-07T07:22:59.613Z  INFO 18999 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757229779613, current=DOWN, previous=UP]
+2025-09-07T07:22:59.616Z  INFO 18999 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T07:22:59.912Z  INFO 18999 --- [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
+2025-09-07T07:22:59.934Z  INFO 18999 --- [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed
+2025-09-07T07:22:59.941Z  INFO 18999 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-07T07:22:59.974Z  INFO 18999 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T07:22:59.977Z  INFO 18999 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-07T07:23:00.272Z  INFO 18999 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - deregister  status: 200
+2025-09-07T07:23:00.295Z  INFO 18999 --- [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-07T07:23:40.985Z  INFO 19326 --- [main] c.example.user.UserServiceApplication    : Starting UserServiceApplication using Java 17.0.16 with PID 19326 (/home/ubuntu/spring/user-service/target/classes started by ubuntu in /home/ubuntu/spring/user-service)
+2025-09-07T07:23:40.992Z DEBUG 19326 --- [main] c.example.user.UserServiceApplication    : Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-07T07:23:40.997Z  INFO 19326 --- [main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-07T07:23:43.435Z  INFO 19326 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-09-07T07:23:43.439Z  INFO 19326 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-09-07T07:23:43.479Z  INFO 19326 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2025-09-07T07:23:44.107Z  INFO 19326 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=bdf0220c-6be3-394c-bc0e-89d5295a4f03
+2025-09-07T07:23:44.314Z  WARN 19326 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:23:44.316Z  WARN 19326 --- [main] ocalVariableTableParameterNameDiscoverer : Using deprecated '-debug' fallback for parameter name resolution. Compile the affected code with '-parameters' instead or avoid its introspection: com.example.common.aspect.ResilienceAspect
+2025-09-07T07:23:45.363Z  INFO 19326 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2025-09-07T07:23:45.405Z  INFO 19326 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-07T07:23:45.406Z  INFO 19326 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-07T07:23:45.661Z  INFO 19326 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-07T07:23:45.661Z  INFO 19326 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4565 ms
+2025-09-07T07:23:48.508Z  WARN 19326 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: e0c7460e-18c8-4a47-b844-f6d0495d32f3
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-07T07:23:49.840Z  INFO 19326 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-09-07T07:23:50.006Z  INFO 19326 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@225890bc, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@d426e01, org.springframework.security.web.context.SecurityContextHolderFilter@11e75942, org.springframework.security.web.header.HeaderWriterFilter@654dbb78, org.springframework.security.web.authentication.logout.LogoutFilter@7fd3c38b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1d9cac6e, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7a91027c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@44b5b54, org.springframework.security.web.session.SessionManagementFilter@dffcf1, org.springframework.security.web.access.ExceptionTranslationFilter@288e50c1, org.springframework.security.web.access.intercept.AuthorizationFilter@1d82d35c]
+2025-09-07T07:23:52.459Z  INFO 19326 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-07T07:23:52.645Z  WARN 19326 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-07T07:23:52.918Z  INFO 19326 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-07T07:23:53.106Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-07T07:23:53.117Z  INFO 19326 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-07T07:23:53.162Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T07:23:53.163Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T07:23:53.164Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T07:23:53.164Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T07:23:53.164Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T07:23:53.164Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-07T07:23:53.164Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T07:23:53.916Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T07:23:53.919Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-07T07:23:53.922Z  INFO 19326 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-07T07:23:53.929Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1757229833928 with initial instances count: 0
+2025-09-07T07:23:53.953Z  INFO 19326 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2025-09-07T07:23:53.953Z  INFO 19326 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1757229833953, current=UP, previous=STARTING]
+2025-09-07T07:23:53.956Z  INFO 19326 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081: registering service...
+2025-09-07T07:23:54.003Z  INFO 19326 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2025-09-07T07:23:54.007Z  INFO 19326 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-07T07:23:54.148Z  INFO 19326 --- [main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 14.01 seconds (process running for 14.649)
+2025-09-07T07:23:54.367Z  INFO 19326 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/user-service:172.31.44.141:8081 - registration status: 204
+2025-09-07T07:24:23.919Z  INFO 19326 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-07T07:24:23.920Z  INFO 19326 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-07T07:24:23.920Z  INFO 19326 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-07T07:24:23.920Z  INFO 19326 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-07T07:24:23.920Z  INFO 19326 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-07T07:24:23.920Z  INFO 19326 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-09-07T07:24:23.920Z  INFO 19326 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-07T07:24:24.089Z  INFO 19326 --- [DiscoveryClient-CacheRefreshExecutor-0] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-07T07:24:47.008Z  INFO 19326 --- [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-07T07:24:47.008Z  INFO 19326 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-07T07:24:47.012Z  INFO 19326 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-09-07T07:24:47.038Z DEBUG 19326 --- [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /api/users/login
+2025-09-07T07:24:47.060Z DEBUG 19326 --- [http-nio-8081-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:24:47.091Z DEBUG 19326 --- [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Secured POST /api/users/login
+2025-09-07T07:24:47.115Z DEBUG 19326 --- [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing POST /error
+2025-09-07T07:24:47.133Z DEBUG 19326 --- [http-nio-8081-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:24:47.136Z DEBUG 19326 --- [http-nio-8081-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2025-09-07T07:25:46.294Z DEBUG 19326 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /auth/login
+2025-09-07T07:25:46.295Z DEBUG 19326 --- [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-09-07T07:25:46.300Z DEBUG 19326 --- [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /auth/login
+2025-09-07T07:25:46.647Z  INFO 19326 --- [http-nio-8081-exec-1] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2025-09-07T07:25:46.984Z ERROR 19326 --- [http-nio-8081-exec-1] c.e.c.exception.GlobalExceptionHandler   : 业务异常:
+
+com.example.common.exception.BusinessException: 用户不存在
+	at com.example.user.service.impl.UserServiceImpl.login(UserServiceImpl.java:40) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.13.jar:6.0.13]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:699) ~[spring-aop-6.0.13.jar:6.0.13]
+	at com.example.user.service.impl.UserServiceImpl$$SpringCGLIB$$0.login(<generated>) ~[classes/:na]
+	at com.example.user.controller.AuthController.login(AuthController.java:29) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:884) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1081) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.15.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.13.jar:6.0.13]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.15.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.1.5.jar:6.1.5]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.13.jar:6.0.13]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.15.jar:10.1.15]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-09-07T07:28:53.168Z  INFO 19326 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
